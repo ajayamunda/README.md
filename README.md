@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2A8&height=200&section=header&text=Ajaya%20Munda&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20Keonjhar%2C%20Odisha&descAlignY=58&descSize=18" width="100%" alt="Ajaya Munda"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2A8&height=180&section=header&text=Ajaya%20Munda&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20Keonjhar%2C%20Odisha&descAlignY=60&descSize=18" width="100%" alt="Ajaya Munda"/>
+
+<img src="docs/photo.jpg" width="150" height="150" alt="Ajaya Munda" style="border-radius:50%;object-fit:cover;margin-top:-70px;border:4px solid #0D1117;"/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=Learning+by+building.;Frontend+Developer+from+Odisha.;Clean+UI.+Simple+code.+Real+projects." alt="Typing intro"/>
@@ -19,20 +21,14 @@
 
 ---
 
-I'm a frontend developer from Keonjhar, Odisha, learning by building. Every project here is something I made to understand a little more than I did the week before.
+## ✨ About
 
-Right now I'm focused on {{React and clean, responsive interfaces}} — writing code that looks good on any screen and feels simple to use.
+I'm a frontend developer from Keonjhar, Odisha, learning by building.
+Every project here exists because I wanted to understand something a little better than last week.
 
-## 🧰 What I'm working with
+Currently focused on React and clean, responsive interfaces — code that looks good on any screen and feels simple to use.
 
-<p>
-  <img alt="HTML" src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white">
-  <img alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black">
-  <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white">
-</p>
+---
 
 ## ⭐ Things I've built
 
@@ -42,11 +38,22 @@ Right now I'm focused on {{React and clean, responsive interfaces}} — writing 
 | [{{Project Two}}]({{link}}) | {{One-line description}} | `JavaScript` |
 | [{{Project Three}}]({{link}}) | {{One-line description}} | `React` |
 
+---
+
 ## 🌱 Learning next
 
-- {{TypeScript}}
-- {{Next.js}}
-- {{Better accessibility and performance}}
+- TypeScript — types that catch mistakes early
+- Next.js — routing and rendering done properly
+- Accessibility — building for everyone, not just most people
+
+---
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username={{your-username}}&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username={{your-username}}&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages"/>
+
+</div>
 
 ---
 
