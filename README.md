@@ -1,15 +1,19 @@
 
 <div align="center">
 
-# Hey, I'm Ajaya Munda 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2A8&height=200&section=header&text=Ajaya%20Munda&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20Keonjhar%2C%20Odisha&descAlignY=58&descSize=18" width="100%" alt="Ajaya Munda"/>
 
-Frontend Developer · Keonjhar, Odisha
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=Learning+by+building.;Frontend+Developer+from+Odisha.;Clean+UI.+Simple+code.+Real+projects." alt="Typing intro"/>
+</a>
 
 <p>
-  <a href="mailto: ajayamunda758021@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hi-EA4335?logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/ajayamunda"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-181717?logo=github&logoColor=white"></a>
-  <a href="https://linkedin.com/in/{{your-username}}"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"></a>
+  <a href="mailto:{{you@email.com}}"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/{{your-username}}"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://linkedin.com/in/{{your-username}}"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,git,github,vscode&theme=dark" alt="Tech stack"/>
 
 </div>
 
