@@ -1,16 +1,15 @@
-# README.md
-AJAYA MUNDA
+
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/logo-light.png">
-  <img alt="{{Project Name}} logo" src="docs/logo-light.png" width="110">
+  <img alt="{{AJAYA MUNDA}} logo" src="docs/logo-light.png" width="110">
 </picture>
 
-# {{Project Name}}
+# {{AJAYA MUNDA}}
 
-{{One short line describing what this project does.}}
+{{A STUDENT MAD IN STACK DEVELOPMENT }}
 
 <p>
   <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-blue">
